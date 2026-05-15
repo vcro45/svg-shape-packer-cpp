@@ -1,0 +1,8 @@
+.DS_Store
+checkpack
+testPoint
+testShape
+*.o
+*.out
+output.svg
+*.log
